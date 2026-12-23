@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://timedilationv2.github.io/technical-writing-portfolio/sitemap.xml
