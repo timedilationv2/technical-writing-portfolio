@@ -1,0 +1,778 @@
+{
+  "name": "Arsalan Khan",
+  "portfolio": "https://timedilationv2.github.io/technical-writing-portfolio/",
+  "linkedin": "https://www.linkedin.com/in/timedilation/",
+  "github": "https://github.com/timedilationv2",
+  "scope": "Public professional work samples and independent demonstrations, not private originals or a verified employment record.",
+  "capabilityIndex": "https://timedilationv2.github.io/technical-writing-portfolio/skills/",
+  "samples": [
+    {
+      "id": "arifwala-plant-systems",
+      "title": "Power Plant Engineering Reference",
+      "originalProjectName": "Arifwala 150 MW Coal-Fired Power Project",
+      "url": "https://timedilationv2.github.io/technical-writing-portfolio/work/arifwala-plant-systems/",
+      "context": "Independent editorial and digital-publishing project",
+      "contribution": "Reorganized the existing engineering proposal into a searchable technical reference. Kept the original source separate from editorial content, organized chapter navigation, preserved drawing references, and documented a conflicting cooling-tower count rather than silently choosing a value.",
+      "deliverablesAndEvidence": "178 source pages; 20 original drawings; 26 edited chapters; engineering drawing register; PDF and browser readers; specification review.",
+      "capabilities": [
+        "Engineering documentation",
+        "technical editing",
+        "requirements traceability",
+        "information architecture",
+        "Markdown publishing",
+        "technical illustrations."
+      ],
+      "scopeAndLimitations": "The source is a proposed power project, not a commissioned facility or a plant designed by Arsalan.",
+      "links": [
+        {
+          "label": "Open publication",
+          "url": "https://timedilationv2.github.io/arifwala-plant-systems/"
+        },
+        {
+          "label": "View source",
+          "url": "https://github.com/timedilationv2/arifwala-plant-systems"
+        }
+      ],
+      "pageCount": 178
+    },
+    {
+      "id": "circulating-water-pipe-inspection-report",
+      "title": "Field Inspection & Corrective Action Report",
+      "originalProjectName": "Circulating Water Pipe Inspection Report",
+      "url": "https://timedilationv2.github.io/technical-writing-portfolio/work/circulating-water-pipe-inspection-report/",
+      "context": "Professional field documentation, editorial portfolio edition",
+      "contribution": "Prepared an inspection report that records field observations, drawing comparisons and photographic evidence. The portfolio edition separates observed conditions from recommended corrective requirements.",
+      "deliverablesAndEvidence": "3-page report; pipe dimensions and elevations; site photographs; findings and corrective requirements.",
+      "capabilities": [
+        "Inspection reporting",
+        "quality documentation",
+        "specification review",
+        "technical writing",
+        "evidence-based reporting."
+      ],
+      "scopeAndLimitations": "Historical report; field execution and acceptance are not established by the portfolio edition.",
+      "links": [
+        {
+          "label": "Full portfolio PDF",
+          "url": "https://timedilationv2.github.io/technical-writing-portfolio/documents/02.pdf"
+        }
+      ],
+      "pageCount": 3
+    },
+    {
+      "id": "industrial-equipment-specifications",
+      "title": "Industrial Equipment Specifications & Supply Scope",
+      "originalProjectName": "Industrial Equipment Specifications",
+      "url": "https://timedilationv2.github.io/technical-writing-portfolio/work/industrial-equipment-specifications/",
+      "context": "Editorial adaptation of manufacturer documentation",
+      "contribution": "Organized historical manufacturer material for a technical reference, preserving equipment specifications, components and source attribution.",
+      "deliverablesAndEvidence": "6-page equipment specification and supply-scope reference; manufacturer illustrations and technical data.",
+      "capabilities": [
+        "Equipment documentation",
+        "technical specifications",
+        "technical editing",
+        "information design."
+      ],
+      "scopeAndLimitations": "Original manufacturer material is attributed; this is not a new engineering design or certified specification.",
+      "links": [
+        {
+          "label": "Full portfolio PDF",
+          "url": "https://timedilationv2.github.io/technical-writing-portfolio/documents/06.pdf"
+        }
+      ],
+      "pageCount": 6
+    },
+    {
+      "id": "electrical-system-field-assessment",
+      "title": "Electrical Equipment Inspection & Field Assessment",
+      "originalProjectName": "Electrical System Field Assessment",
+      "url": "https://timedilationv2.github.io/technical-writing-portfolio/work/electrical-system-field-assessment/",
+      "context": "Professional fieldwork; co-authored technical report",
+      "contribution": "Co-authored the original field report and proofread and rewrote technical text. The redacted edition organizes equipment observations, recommended disposition, technical data and photographic evidence.",
+      "deliverablesAndEvidence": "12-page redacted report; findings; milestones; technical data; photographs and drawing register.",
+      "capabilities": [
+        "Field inspection reporting",
+        "technical proofreading",
+        "electrical equipment documentation",
+        "redaction",
+        "technical editing."
+      ],
+      "scopeAndLimitations": "The writer did not independently approve engineering recommendations; identifying details are withheld.",
+      "links": [
+        {
+          "label": "Full portfolio PDF",
+          "url": "https://timedilationv2.github.io/technical-writing-portfolio/documents/09.pdf"
+        }
+      ],
+      "pageCount": 12
+    },
+    {
+      "id": "battery-pack-assembly-proposal",
+      "title": "Before-and-After Technical Editing",
+      "originalProjectName": "Battery Pack Assembly Proposal",
+      "url": "https://timedilationv2.github.io/technical-writing-portfolio/work/battery-pack-assembly-proposal/",
+      "context": "Professional technical editing sample",
+      "contribution": "Revised selected original passages for an international audience, simplifying sentence structure and terminology without losing engineering quantities; retained a specification discrepancy for clarification.",
+      "deliverablesAndEvidence": "1-page before-and-after sample with three editing decisions and an unresolved capacity-range query.",
+      "capabilities": [
+        "Plain-language technical editing",
+        "specification consistency",
+        "terminology",
+        "editorial judgment."
+      ],
+      "scopeAndLimitations": "Source market claims not independently validated; original author withheld.",
+      "links": [
+        {
+          "label": "Full portfolio PDF",
+          "url": "https://timedilationv2.github.io/technical-writing-portfolio/documents/03.pdf"
+        }
+      ],
+      "pageCount": 1
+    },
+    {
+      "id": "waste-heat-recovery-questionnaire",
+      "title": "Engineering Requirements & Data Collection",
+      "originalProjectName": "Waste Heat Recovery Questionnaire",
+      "url": "https://timedilationv2.github.io/technical-writing-portfolio/work/waste-heat-recovery-questionnaire/",
+      "context": "Professional engineering requirements questionnaire",
+      "contribution": "Wrote a questionnaire to gather kiln, cooler, mill and site operating information before engineering a waste heat recovery proposal. Connected supporting records and measurements to the decision being made.",
+      "deliverablesAndEvidence": "7-page portfolio edition including six original questionnaire pages and a process-flow illustration.",
+      "capabilities": [
+        "Engineering requirements gathering",
+        "technical forms",
+        "data collection",
+        "process documentation."
+      ],
+      "scopeAndLimitations": "Blank historical questionnaire with reference values; not an actual client survey response or completed design.",
+      "links": [
+        {
+          "label": "Full portfolio PDF",
+          "url": "https://timedilationv2.github.io/technical-writing-portfolio/documents/04.pdf"
+        }
+      ],
+      "pageCount": 7
+    },
+    {
+      "id": "engineering-construction-capability-statement",
+      "title": "Engineering Services & Capability Statement",
+      "originalProjectName": "Engineering & Construction Capability Statement",
+      "url": "https://timedilationv2.github.io/technical-writing-portfolio/work/engineering-construction-capability-statement/",
+      "context": "Editorial adaptation of archived corporate documentation",
+      "contribution": "Condensed historical engineering-services material into a structured capability reference, preserving service scope and source mapping while removing identifying details.",
+      "deliverablesAndEvidence": "4-page anonymized capability statement; service categories; source register; editorial record.",
+      "capabilities": [
+        "Technical communication",
+        "executive summaries",
+        "source mapping",
+        "redaction",
+        "information design."
+      ],
+      "scopeAndLimitations": "Illustrative image is not a source photograph; client and commercial identities are withheld.",
+      "links": [
+        {
+          "label": "Full portfolio PDF",
+          "url": "https://timedilationv2.github.io/technical-writing-portfolio/documents/08.pdf"
+        }
+      ],
+      "pageCount": 4
+    },
+    {
+      "id": "hr-and-organizational-management-guidelines",
+      "title": "HR Policy & Procedure Manual",
+      "originalProjectName": "HR and Organizational Management Guidelines",
+      "url": "https://timedilationv2.github.io/technical-writing-portfolio/work/hr-and-organizational-management-guidelines/",
+      "context": "Professional policy writing, historical portfolio edition",
+      "contribution": "Wrote the original policy guide and presented its personnel policies and administrative responsibilities in a structured review edition with contents navigation.",
+      "deliverablesAndEvidence": "22-page manual; recruitment, appraisal, disciplinary and administrative policies; forms; linked contents.",
+      "capabilities": [
+        "Policy and procedure documentation",
+        "training reference",
+        "document organization",
+        "editorial publishing."
+      ],
+      "scopeAndLimitations": "Historical guidance for professional evaluation; not current authorized HR policy.",
+      "links": [
+        {
+          "label": "Full portfolio PDF",
+          "url": "https://timedilationv2.github.io/technical-writing-portfolio/documents/05.pdf"
+        }
+      ],
+      "pageCount": 22
+    },
+    {
+      "id": "organizational-change-management-framework",
+      "title": "Organizational Change Management Procedures",
+      "originalProjectName": "Organizational Change Management Framework",
+      "url": "https://timedilationv2.github.io/technical-writing-portfolio/work/organizational-change-management-framework/",
+      "context": "Editorial portfolio edition of an archived change-management framework",
+      "contribution": "Reorganized a historical framework as an implementation reference, with planning, communication, training and adoption assessment connected to the original material.",
+      "deliverablesAndEvidence": "9-page framework; stakeholder and communication planning; training; adoption measures; source register.",
+      "capabilities": [
+        "Business process documentation",
+        "change management",
+        "stakeholder communication",
+        "training documentation."
+      ],
+      "scopeAndLimitations": "Portfolio adaptation of archived material; no client adoption or business outcome is asserted.",
+      "links": [
+        {
+          "label": "Full portfolio PDF",
+          "url": "https://timedilationv2.github.io/technical-writing-portfolio/documents/07.pdf"
+        }
+      ],
+      "pageCount": 9
+    },
+    {
+      "id": "ember-writing-desk",
+      "title": "Markdown Authoring, Review & Export Workspace",
+      "originalProjectName": "Ember: Writing desk",
+      "url": "https://timedilationv2.github.io/technical-writing-portfolio/work/ember-writing-desk/",
+      "context": "Independent document-authoring tool",
+      "contribution": "Demonstrates Markdown authoring, review, preview, export and a local document library.",
+      "deliverablesAndEvidence": "Browser-based writing workspace; searchable examples; optional metadata API.",
+      "capabilities": [
+        "Markdown authoring",
+        "document review",
+        "content lifecycle",
+        "digital publishing."
+      ],
+      "scopeAndLimitations": "Independent tool demonstration.",
+      "links": [
+        {
+          "label": "Open writing desk",
+          "url": "https://timedilationv2.github.io/silov0/"
+        },
+        {
+          "label": "Repository",
+          "url": "https://github.com/timedilationv2/silov0"
+        }
+      ],
+      "pageCount": null
+    },
+    {
+      "id": "ember-cms",
+      "title": "Handbook Authoring & Digital Publishing",
+      "originalProjectName": "Ember CMS",
+      "url": "https://timedilationv2.github.io/technical-writing-portfolio/work/ember-cms/",
+      "context": "Independent BookStack adaptation",
+      "contribution": "Built and documented a local authoring and publishing workflow for operational handbooks, with setup and reading formats. The demonstration organizes long-form content into shelves, books, chapters and pages.",
+      "deliverablesAndEvidence": "Local setup guide; operations handbook; standalone reading formats; BookStack-based source.",
+      "capabilities": [
+        "Knowledge management",
+        "content management",
+        "structured authoring",
+        "operations handbooks",
+        "Markdown publishing."
+      ],
+      "scopeAndLimitations": "BookStack adaptation, not a proprietary CMS built from scratch or a production client deployment.",
+      "links": [
+        {
+          "label": "View handbook",
+          "url": "https://timedilationv2.github.io/ember-cms/"
+        },
+        {
+          "label": "Repository",
+          "url": "https://github.com/timedilationv2/ember-cms"
+        }
+      ],
+      "pageCount": null
+    },
+    {
+      "id": "ditadocs",
+      "title": "DITA/XML Structured Authoring Demo",
+      "originalProjectName": "DITADocs",
+      "url": "https://timedilationv2.github.io/technical-writing-portfolio/work/ditadocs/",
+      "context": "Independent structured-authoring demonstration",
+      "contribution": "Organizes technical content as DITA XML topics and maps, with build instructions and a topic-based publishing example.",
+      "deliverablesAndEvidence": "DITA topics, maps, source files, build script and documentation.",
+      "capabilities": [
+        "DITA",
+        "XML",
+        "structured authoring",
+        "topic-based writing",
+        "docs-as-code."
+      ],
+      "scopeAndLimitations": "Demonstration, not a claim of enterprise DITA deployment.",
+      "links": [
+        {
+          "label": "Inspect DITA source",
+          "url": "https://github.com/timedilationv2/ditadocs"
+        }
+      ],
+      "pageCount": null
+    },
+    {
+      "id": "trikiwiki",
+      "title": "Markdown Knowledge Base & Troubleshooting Wiki",
+      "originalProjectName": "TrikiWiki",
+      "url": "https://timedilationv2.github.io/technical-writing-portfolio/work/trikiwiki/",
+      "context": "Independent wiki prototype",
+      "contribution": "Organizes a Markdown documentation knowledge base into installation, usage, API reference, development and troubleshooting.",
+      "deliverablesAndEvidence": "Wiki content structure and documentation source.",
+      "capabilities": [
+        "Knowledge bases",
+        "Markdown",
+        "troubleshooting documentation",
+        "documentation taxonomy."
+      ],
+      "scopeAndLimitations": "Documentation structure prototype.",
+      "links": [
+        {
+          "label": "View wiki repository",
+          "url": "https://github.com/timedilationv2/scaledocumentation"
+        }
+      ],
+      "pageCount": null
+    },
+    {
+      "id": "brinker",
+      "title": "Git-Based Documentation Publishing Experiment",
+      "originalProjectName": "Brinker",
+      "url": "https://timedilationv2.github.io/technical-writing-portfolio/work/brinker/",
+      "context": "Independent docs-as-code experiment",
+      "contribution": "Explores Git-based documentation and Docusaurus publishing, including navigation configuration and content examples.",
+      "deliverablesAndEvidence": "Docusaurus source; documentation and blog configuration; writing examples.",
+      "capabilities": [
+        "Git",
+        "Markdown",
+        "Docusaurus",
+        "docs-as-code",
+        "publishing."
+      ],
+      "scopeAndLimitations": "Earlier independent experiment.",
+      "links": [
+        {
+          "label": "View source",
+          "url": "https://github.com/timedilationv2/brinker"
+        }
+      ],
+      "pageCount": null
+    },
+    {
+      "id": "dispatch-api",
+      "title": "API Troubleshooting & Retry Instructions",
+      "originalProjectName": "Dispatch API",
+      "url": "https://timedilationv2.github.io/technical-writing-portfolio/work/dispatch-api/",
+      "context": "Independent API documentation and training sample",
+      "contribution": "Designed an instructional shipping-integration scenario explaining ambiguous timeouts, retries and retry keys. Provided endpoint reference, worked examples, a simulator and a local testing demonstration.",
+      "deliverablesAndEvidence": "Quick start; annotated walkthrough; request/response examples; retry and recovery guidance; simulator.",
+      "capabilities": [
+        "API documentation",
+        "REST",
+        "troubleshooting",
+        "technical training",
+        "Docusaurus",
+        "docs-as-code."
+      ],
+      "scopeAndLimitations": "Fictional integration scenario; not paid client work or a verified production API.",
+      "links": [
+        {
+          "label": "Read developer guide",
+          "url": "https://timedilationv2.github.io/dispatch-api/"
+        },
+        {
+          "label": "Repository",
+          "url": "https://github.com/timedilationv2/dispatch-api"
+        }
+      ],
+      "pageCount": null
+    },
+    {
+      "id": "field-notes",
+      "title": "Interactive Technical Tutorial & Worked Calculations",
+      "originalProjectName": "Field Notes",
+      "url": "https://timedilationv2.github.io/technical-writing-portfolio/work/field-notes/",
+      "context": "Independent instructional and publishing adaptation",
+      "contribution": "Uses a worked audio-processing calculation and an interactive budget planner to demonstrate technical explanation and a publishing workflow.",
+      "deliverablesAndEvidence": "Interactive calculation tool; worked example; calculation source; fictional workflow.",
+      "capabilities": [
+        "Technical tutorials",
+        "instructional design",
+        "worked examples",
+        "Docusaurus."
+      ],
+      "scopeAndLimitations": "Fictional workflow; not production client work.",
+      "links": [
+        {
+          "label": "Read Field Notes",
+          "url": "https://timedilationv2.github.io/docusaurus/"
+        },
+        {
+          "label": "Guide branch",
+          "url": "https://github.com/timedilationv2/docusaurus/tree/ember-guide"
+        }
+      ],
+      "pageCount": null
+    },
+    {
+      "id": "virtualdocs",
+      "title": "API Validation & AI Testing Reference",
+      "originalProjectName": "VirtualDocs",
+      "url": "https://timedilationv2.github.io/technical-writing-portfolio/work/virtualdocs/",
+      "context": "Independent API and AI testing reference",
+      "contribution": "Presents reference material for API validation, test design and generative AI testing within a SaaS scenario.",
+      "deliverablesAndEvidence": "MkDocs site; API validation and AI testing reference.",
+      "capabilities": [
+        "API documentation",
+        "validation",
+        "test design",
+        "MkDocs."
+      ],
+      "scopeAndLimitations": "Reference demonstration, not verified production deployment.",
+      "links": [
+        {
+          "label": "Read documentation",
+          "url": "https://timedilationv2.github.io/virtualdocs/"
+        },
+        {
+          "label": "Repository",
+          "url": "https://github.com/timedilationv2/virtualdocs"
+        }
+      ],
+      "pageCount": null
+    },
+    {
+      "id": "datacleaner",
+      "title": "CLI & SDK Installation and Usage Guides",
+      "originalProjectName": "DataCleaner",
+      "url": "https://timedilationv2.github.io/technical-writing-portfolio/work/datacleaner/",
+      "context": "Independent fictional CLI and SDK sample",
+      "contribution": "Documents installation, configuration and usage examples for a CSV and JSON cleaning concept.",
+      "deliverablesAndEvidence": "CLI and SDK example directories; installation and usage guidance.",
+      "capabilities": [
+        "CLI documentation",
+        "SDK documentation",
+        "software setup",
+        "data formats."
+      ],
+      "scopeAndLimitations": "Fictional documentation sample.",
+      "links": [
+        {
+          "label": "Read documentation source",
+          "url": "https://github.com/timedilationv2/datacleaner-docs"
+        }
+      ],
+      "pageCount": null
+    },
+    {
+      "id": "noodlecloud",
+      "title": "Cloud API Architecture & Integration Documentation",
+      "originalProjectName": "NoodleCloud",
+      "url": "https://timedilationv2.github.io/technical-writing-portfolio/work/noodlecloud/",
+      "context": "Independent proposed architecture",
+      "contribution": "Describes a multicloud API concept with setup, architecture and security considerations.",
+      "deliverablesAndEvidence": "Reference pages describing a proposed multicloud validation API.",
+      "capabilities": [
+        "Cloud architecture documentation",
+        "API integration guidance",
+        "technical explanation."
+      ],
+      "scopeAndLimitations": "Proposed architecture; no deployment or production validation claimed.",
+      "links": [
+        {
+          "label": "Read reference",
+          "url": "https://github.com/timedilationv2/noodlecloud"
+        }
+      ],
+      "pageCount": null
+    },
+    {
+      "id": "flight-deck-avionics-systems",
+      "title": "Aircraft Systems Technical Reference",
+      "originalProjectName": "Flight Deck & Avionics Systems",
+      "url": "https://timedilationv2.github.io/technical-writing-portfolio/work/flight-deck-avionics-systems/",
+      "context": "Earlier independent engineering reference publication",
+      "contribution": "Organizes an aviation systems reference in a MkDocs publishing structure.",
+      "deliverablesAndEvidence": "Aviation systems reference PDF and documentation source.",
+      "capabilities": [
+        "Engineering reference",
+        "aviation documentation",
+        "MkDocs",
+        "publishing."
+      ],
+      "scopeAndLimitations": "Reference project, not approved aircraft operating instructions.",
+      "links": [
+        {
+          "label": "Inspect publication source",
+          "url": "https://github.com/timedilationv2/flight-deckavionics"
+        }
+      ],
+      "pageCount": null
+    },
+    {
+      "id": "applied-ai-lab",
+      "title": "AI Context Retention & Token Efficiency Study",
+      "originalProjectName": "Applied AI Lab",
+      "url": "https://timedilationv2.github.io/technical-writing-portfolio/work/applied-ai-lab/",
+      "context": "Independent reproducible research experiment",
+      "contribution": "Compared four ways of retaining context for a shipping-support scenario. Evaluated whether required scan records remained available in synthetic cases and measured input-token volume against full history.",
+      "deliverablesAndEvidence": "64/64 cases retained the needed records using the delay ledger; 91.8% fewer input tokens than full history; CSV traces, test logic and repository.",
+      "capabilities": [
+        "Context engineering",
+        "AI workflow design",
+        "experiment design",
+        "token efficiency",
+        "evaluation",
+        "reproducible documentation."
+      ],
+      "scopeAndLimitations": "No language model was called; this tests context availability, not production answer accuracy or monetary savings.",
+      "links": [
+        {
+          "label": "Read study and reproduce",
+          "url": "https://github.com/timedilationv2/applied-ai-lab"
+        }
+      ],
+      "pageCount": null
+    },
+    {
+      "id": "ember-support-assistant",
+      "title": "Knowledge Retrieval & Support Assistant Lab",
+      "originalProjectName": "Ember support assistant",
+      "url": "https://timedilationv2.github.io/technical-writing-portfolio/work/ember-support-assistant/",
+      "context": "Independent knowledge retrieval lab",
+      "contribution": "Documents a Dify workflow adaptation with retrieval guidance, local baseline checks and acceptance questions.",
+      "deliverablesAndEvidence": "Workflow YAML; six local baseline checks; knowledge retrieval tutorial; acceptance questions.",
+      "capabilities": [
+        "AI workflows",
+        "knowledge retrieval",
+        "acceptance criteria",
+        "testing",
+        "Dify."
+      ],
+      "scopeAndLimitations": "Dify runtime and language model performance remain unverified.",
+      "links": [
+        {
+          "label": "Read lab and test instructions",
+          "url": "https://github.com/timedilationv2/dify/blob/main/EMBER-LAB.md"
+        },
+        {
+          "label": "Fork",
+          "url": "https://github.com/timedilationv2/dify"
+        }
+      ],
+      "pageCount": null
+    },
+    {
+      "id": "texelcv",
+      "title": "Computer Vision Architecture & Technical Concept",
+      "originalProjectName": "TexelCV",
+      "url": "https://timedilationv2.github.io/technical-writing-portfolio/work/texelcv/",
+      "context": "Independent computer-vision concept",
+      "contribution": "Documents a proposed facial-texture deepfake detection pipeline, architecture and technology stack.",
+      "deliverablesAndEvidence": "Architecture notes; proposed technology stack; FAQ.",
+      "capabilities": [
+        "Architecture documentation",
+        "computer vision research",
+        "technical explanation."
+      ],
+      "scopeAndLimitations": "No validated model results claimed.",
+      "links": [
+        {
+          "label": "Read design notes",
+          "url": "https://github.com/timedilationv2/texelcv"
+        }
+      ],
+      "pageCount": null
+    },
+    {
+      "id": "chain-of-thought-hub",
+      "title": "Structured Prompting & AI Reasoning Reference",
+      "originalProjectName": "Chain-of-Thought Hub",
+      "url": "https://timedilationv2.github.io/technical-writing-portfolio/work/chain-of-thought-hub/",
+      "context": "Independent research reference",
+      "contribution": "Organizes structured prompting and AI reasoning research into an explanatory report and curated references.",
+      "deliverablesAndEvidence": "Interactive explanatory report; research links.",
+      "capabilities": [
+        "Prompt design",
+        "AI research",
+        "reference organization."
+      ],
+      "scopeAndLimitations": "Research reference; not model training or validated inference optimization.",
+      "links": [
+        {
+          "label": "Read report",
+          "url": "https://timedilationv2.github.io/chainofthought/"
+        },
+        {
+          "label": "Repository",
+          "url": "https://github.com/timedilationv2/chainofthought"
+        }
+      ],
+      "pageCount": null
+    },
+    {
+      "id": "vision-learning",
+      "title": "Computer Vision Research Notebook",
+      "originalProjectName": "Vision Learning",
+      "url": "https://timedilationv2.github.io/technical-writing-portfolio/work/vision-learning/",
+      "context": "Independent study notebook",
+      "contribution": "Curates a learning path covering computer vision, image processing and deep learning.",
+      "deliverablesAndEvidence": "Research notebook; linked study materials.",
+      "capabilities": [
+        "Research organization",
+        "knowledge management",
+        "computer vision."
+      ],
+      "scopeAndLimitations": "Study plan, not completed research results.",
+      "links": [
+        {
+          "label": "Browse learning notes",
+          "url": "https://github.com/timedilationv2/vision-learning"
+        }
+      ],
+      "pageCount": null
+    },
+    {
+      "id": "workspaces-ai",
+      "title": "Browser-Based Research & Knowledge Workspace",
+      "originalProjectName": "Workspaces AI",
+      "url": "https://timedilationv2.github.io/technical-writing-portfolio/work/workspaces-ai/",
+      "context": "Independent browser workspace prototype",
+      "contribution": "Explores a modular interface for organizing notes, links, clipboard material and snippets.",
+      "deliverablesAndEvidence": "Browser-based workspace interface.",
+      "capabilities": [
+        "Research workflows",
+        "knowledge organization",
+        "interface documentation."
+      ],
+      "scopeAndLimitations": "Prototype.",
+      "links": [
+        {
+          "label": "Open prototype",
+          "url": "https://workspacesai.vercel.app"
+        },
+        {
+          "label": "Repository",
+          "url": "https://github.com/timedilationv2/workspacesai"
+        }
+      ],
+      "pageCount": null
+    },
+    {
+      "id": "sophie-ai",
+      "title": "AI Model & Provider Discovery Interface",
+      "originalProjectName": "Sophie AI",
+      "url": "https://timedilationv2.github.io/technical-writing-portfolio/work/sophie-ai/",
+      "context": "Independent AI model discovery prototype",
+      "contribution": "Explores a directory interface for model providers, services, features and tools.",
+      "deliverablesAndEvidence": "Provider directory and discovery interface.",
+      "capabilities": [
+        "AI tool research",
+        "information organization",
+        "interface design."
+      ],
+      "scopeAndLimitations": "Prototype; provider capabilities may change.",
+      "links": [
+        {
+          "label": "Inspect prototype",
+          "url": "https://github.com/timedilationv2/sophie-ai"
+        }
+      ],
+      "pageCount": null
+    },
+    {
+      "id": "flowai",
+      "title": "Web Application Setup & Deployment Prototype",
+      "originalProjectName": "FlowAI",
+      "url": "https://timedilationv2.github.io/technical-writing-portfolio/work/flowai/",
+      "context": "Independent application prototype",
+      "contribution": "Documents local and Docker setup for a simple frontend and Flask backend.",
+      "deliverablesAndEvidence": "Frontend and server source; setup and deployment instructions.",
+      "capabilities": [
+        "Software setup documentation",
+        "Flask",
+        "Docker",
+        "technical workflows."
+      ],
+      "scopeAndLimitations": "Prototype, not production service.",
+      "links": [
+        {
+          "label": "Inspect project",
+          "url": "https://github.com/timedilationv2/flowai"
+        },
+        {
+          "label": "Project plan",
+          "url": "https://github.com/timedilationv2/flowaitest"
+        }
+      ],
+      "pageCount": null
+    },
+    {
+      "id": "skittly",
+      "title": "Job Application Workflow Prototype",
+      "originalProjectName": "Skittly",
+      "url": "https://timedilationv2.github.io/technical-writing-portfolio/work/skittly/",
+      "context": "Independent earlier job-application workflow prototype",
+      "contribution": "Organizes an application-assistance concept into frontend, hub and documentation repositories.",
+      "deliverablesAndEvidence": "Repository structure and early interface concept.",
+      "capabilities": [
+        "Workflow documentation",
+        "software prototypes",
+        "information architecture."
+      ],
+      "scopeAndLimitations": "No production service claimed.",
+      "links": [
+        {
+          "label": "Project repository",
+          "url": "https://github.com/timedilationv2/skittly"
+        },
+        {
+          "label": "Frontend",
+          "url": "https://github.com/timedilationv2/skittly-frontend"
+        },
+        {
+          "label": "Documentation",
+          "url": "https://github.com/timedilationv2/skittly-docs"
+        },
+        {
+          "label": "Hub",
+          "url": "https://github.com/timedilationv2/skittly-hub"
+        }
+      ],
+      "pageCount": null
+    },
+    {
+      "id": "prompt-sidekick",
+      "title": "Structured Prompt Authoring Concept",
+      "originalProjectName": "Prompt Sidekick",
+      "url": "https://timedilationv2.github.io/technical-writing-portfolio/work/prompt-sidekick/",
+      "context": "Independent product concept",
+      "contribution": "Describes a guided prompt authoring workflow that converts incomplete requests into structured instructions.",
+      "deliverablesAndEvidence": "Written concept and guidance for guided prompt authoring.",
+      "capabilities": [
+        "Prompt design",
+        "structured instructions",
+        "AI workflow research."
+      ],
+      "scopeAndLimitations": "Concept, not deployed application.",
+      "links": [
+        {
+          "label": "Read concept",
+          "url": "https://github.com/timedilationv2/prompt-sidekick"
+        }
+      ],
+      "pageCount": null
+    },
+    {
+      "id": "interactive-r-sum",
+      "title": "Interactive Résumé Interface Experiment",
+      "originalProjectName": "Interactive résumé",
+      "url": "https://timedilationv2.github.io/technical-writing-portfolio/work/interactive-r-sum/",
+      "context": "Independent interface experiment",
+      "contribution": "Explores a terminal-inspired presentation of a résumé.",
+      "deliverablesAndEvidence": "Web interaction experiment.",
+      "capabilities": [
+        "Interface design",
+        "digital publishing."
+      ],
+      "scopeAndLimitations": "Earlier interface experiment, not a current résumé.",
+      "links": [
+        {
+          "label": "Inspect repository",
+          "url": "https://github.com/timedilationv2/interactive-resume"
+        }
+      ],
+      "pageCount": null
+    }
+  ]
+}
