@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PDF sample · Arsalan Khan</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f8fa;color:#17171d;font:15px/1.5 Inter,ui-sans-serif,system-ui,sans-serif;height:100vh;height:100dvh;display:flex;flex-direction:column}header{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:16px 24px;border-bottom:1px solid #dedee6;background:#fff}a{color:inherit;font-weight:700;text-underline-offset:3px}a:focus-visible{outline:3px solid #5744ed;outline-offset:4px}.back{text-decoration:none}.back:hover{text-decoration:underline}.direct{font-size:13px;color:#555562}main{flex:1;min-height:0}iframe{display:block;border:0;width:100%;height:100%}#error{padding:24px}#error[hidden]{display:none}@media(max-width:500px){header{padding:12px 16px}}
+</style>
+<link rel="stylesheet" href="navigation.css"><script defer src="navigation.js"></script></head>
+<body>
+<header><a class="back" href="index.html#samples">← Back to samples</a><a class="direct" id="direct" target="_blank" rel="noopener noreferrer" hidden>Open PDF in a new tab ↗</a></header>
+<main><p id="error" hidden>Sorry, this sample could not be opened. Return to the samples and try again.</p><iframe id="pdf" title="PDF sample"></iframe></main>
+<script>
+if(new URLSearchParams(location.search).get('from')==='archive'){const back=document.querySelector('.back');back.href='archive.html#ai';back.textContent='← Back to AI search'}const file=new URLSearchParams(location.search).get('file')
+if(/^0[2-9]$/.test(file)){
+ const back=document.querySelector('.back')
+ if(!new URLSearchParams(location.search).has('from'))back.href='directory/index.html#pdf-'+file
+ if(!new URLSearchParams(location.search).has('from'))back.textContent='← File directory'
+ const direct=document.getElementById('direct')
+ direct.href='directory/portfolio/documents/'+file+'.pdf'
+ direct.hidden=false
+ document.getElementById('pdf').src=direct.href
+}else try{const u=new URL(new URLSearchParams(location.search).get('src'));if(u.origin!=='https://timedilationv2.github.io'||!u.pathname.startsWith('/technical-writing-portfolio/')||!u.pathname.toLowerCase().endsWith('.pdf'))throw new Error('Invalid sample');document.getElementById('pdf').src=u.href;const direct=document.getElementById('direct');direct.href=u.href;direct.hidden=false}catch(e){document.getElementById('pdf').hidden=true;document.getElementById('error').hidden=false}
+</script>
+</body>
+</html>

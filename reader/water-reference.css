@@ -1,0 +1,32 @@
+html{background:#fff}.water-main{max-width:1240px}
+.water-intro{padding:25px clamp(18px,4vw,48px) 19px;border-bottom:1px solid #d4dfe7}
+.water-intro h1{font:600 clamp(35px,4vw,51px)/1.1 Georgia,serif;color:#172b40;margin:5px 0 9px}
+.water-intro>p:not(.kicker){max-width:76ch;margin:0;color:#435a6e}
+.related-views{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:8px}
+.related-views a{min-height:38px;display:inline-flex;align-items:center;font-size:.83rem}
+.water-grid{display:grid;grid-template-columns:minmax(210px,280px) minmax(0,1fr);align-items:start;gap:clamp(22px,4vw,46px);padding:17px clamp(18px,4vw,48px) 35px}
+.water-rail{position:sticky;top:calc(var(--journey-header-height,60px) + 14px);max-height:calc(100dvh - var(--journey-header-height,60px) - 25px);overflow:auto}
+.water-rail form{margin:0 0 8px}.water-rail label{display:block;margin:0 0 5px;font-weight:700;color:#24435c}
+.water-rail form div{display:flex;gap:5px}.water-rail input{font-size:.82rem;min-width:0;flex:1;border:1px solid #a8bdcb;padding:7px 8px;min-height:40px}
+.water-rail button{font-size:.8rem}.water-rail nav ul{list-style:none;margin:0;padding:0}
+.water-rail li a{display:block;padding:10px 6px;border-top:1px solid #dbe5eb;color:#214c6b;text-decoration:none;font-size:.84rem}
+.water-rail li a:hover,.water-rail li a:focus-visible{text-decoration:underline}
+#water-result-count{font-size:.8rem;color:#435d71;margin:8px 0 12px}
+#water-records{min-width:0}.work-record{padding:6px 0 22px;border-bottom:1px solid #cbd7e0;scroll-margin-top:14px;margin:0 0 21px}
+.work-record .record-status{display:inline-block;margin:0;color:#48657d;font-size:.73rem;font-weight:700;letter-spacing:.035em;text-transform:uppercase}
+.work-record[data-tags*="five"] .record-status,.work-record[id="foundations"] .record-status,.work-record[id="treatment"] .record-status{color:#92552d}
+.work-record h2{font-size:clamp(22px,3vw,30px);line-height:1.2;margin:3px 0 8px;color:#172e42}
+.record-lead{margin:0 0 15px;max-width:70ch}
+.work-record dl{margin:0 0 15px;border-block:1px solid #cdd9e1}
+.datum{display:grid;grid-template-columns:minmax(115px,32%) minmax(0,1fr);gap:10px;padding:9px 0;border-bottom:1px solid #e3eaf0;font-size:.9rem}
+.datum:last-child{border:0}.datum dt{color:#3c566c}.datum dd{margin:0;color:#19344a}
+.datum strong{font-weight:650;display:block}.datum small{display:block;font-size:.78rem;margin-top:2px}
+.review-note{font-size:.86rem;margin:0 0 9px;max-width:72ch;color:#405a6c}.related-drawing{margin:0;font-size:.83rem}
+.evidence{color:#1d567b;text-underline-offset:.2em}
+#water-source:not([open]){display:none}#water-source[open]{display:flex;flex-direction:column}
+#water-source{padding:0;border:1px solid #c6d6e2;width:min(760px,95vw);height:min(820px,92dvh);max-height:92dvh;background:#f1f5f8;color:#172942}
+#water-source::backdrop{background:#0e213660}.water-source-head,.water-source-tools{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 15px;background:#fff;border-bottom:1px solid #cdd9e2;flex-wrap:wrap}
+.water-source-head h2{font-size:1rem;margin:1px 0}.water-source-head small{font-size:.75rem;color:#52687a}
+.water-source-tools a{font-size:.85rem;min-height:34px;display:inline-flex;align-items:center}
+.water-source-pan{flex:1;min-height:0;overflow:auto;padding:12px}.water-source-pan img{display:block;width:100%;height:auto}
+@media(max-width:760px){.water-grid{display:block}.water-rail{position:static;max-height:none;margin-bottom:19px}.water-rail nav{max-height:125px;overflow:auto}.datum{grid-template-columns:1fr;gap:1px}.datum dd small{margin-top:0}.water-ref .journey-header .journey-row nav{gap:4px;font-size:.72rem}.water-ref .journey-header .journey-row nav a[data-journey-mode=home]{white-space:normal;line-height:1.1;max-width:71px}}

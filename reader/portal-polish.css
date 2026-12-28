@@ -1,0 +1,21 @@
+/* Small, scoped improvements to the existing cover and navigation. */
+#portal-home-content .simple-reading-links a{align-items:center;justify-content:space-between;gap:12px;min-height:60px}
+#portal-home-content .simple-reading-links .format-copy{display:flex;flex-direction:column;gap:2px;min-width:0;font:inherit;color:inherit}
+#portal-home-content .simple-reading-links small{font-size:.74rem;line-height:1.35;font-weight:400;color:#526b78;font-variant-numeric:tabular-nums}
+#portal-home-content .simple-reading-links a:focus-visible{outline-offset:2px}
+#portal-home-content .supplemental-links{display:flex;flex-wrap:wrap;align-items:center;column-gap:20px;row-gap:0;margin-top:4px}
+#portal-home-content .supplemental-links .simple-summary{display:inline-flex;align-items:center;margin:0;min-height:34px;font-size:.83rem}
+#portal-home-content #resume-reading{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:38px;padding:7px 0;margin:4px 0 0;border-top:1px solid #d6e0e4;font-size:.83rem;font-weight:650;color:#225063;text-decoration:none}
+#portal-home-content #resume-reading[hidden]{display:none}
+#portal-home-content #resume-reading:hover{text-decoration:underline}
+#portal-home-content .contact-marks a{min-height:36px;min-width:36px;display:grid;place-items:center}
+.portal-skip{position:fixed;top:7px;left:10px;z-index:999;transform:translateY(-160%);background:white;color:#173b4b;border:2px solid #a9693f;padding:9px 13px}
+.portal-skip:focus-visible{transform:none}
+#portal-main:focus{outline:none}
+@media(max-width:760px),(max-width:1024px) and (pointer:coarse){
+ #portal-home-content .simple-reading-links a{min-height:55px;padding:8px 0}
+ #portal-home-content .simple-reading-links small{font-size:.72rem}
+ #portal-home-content .supplemental-links{column-gap:14px}
+ #portal-home-content .supplemental-links .simple-summary{min-height:44px}
+ #portal-home-content #resume-reading{min-height:44px}
+}

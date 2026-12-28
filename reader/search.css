@@ -1,0 +1,11 @@
+.search-main{padding:22px clamp(20px,5vw,66px) 32px}
+.lookup{padding:14px 16px;border:1px solid var(--line);border-radius:10px;background:#f4f8fb;max-width:760px}
+.lookup>div{display:flex;gap:6px;margin-top:4px}.lookup input{flex:1;min-width:0;border:1px solid #a8bdcb;border-radius:3px;padding:8px;background:#fff}
+.lookup button{background:#245471;color:white;border-color:#245471;border-radius:4px;padding-inline:14px}.lookup button:hover{background:#1c4058}
+.search-note,#result-summary{color:var(--mute);font-size:.86rem}.catalog,.result-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 36px}
+.catalog{margin-top:22px}.catalog h2,.result-groups h2{font-weight:660;font-size:1.05rem;margin:7px 0 10px;border-bottom:2px solid var(--line);padding-bottom:7px}
+.catalog h2 span{color:#48647a;font-size:.74rem;font-weight:500;margin-left:.3em;white-space:nowrap}
+.catalog ul,.result-groups ol{list-style:none;margin:0;padding:0}.catalog li,.result-groups li{padding:7px 0;border-bottom:1px solid var(--line);font-size:.86rem}
+.result-groups section{padding:10px 14px;background:#f6f9fb;border-radius:7px}.result-groups li span{color:var(--mute);display:block;font-size:.78rem}
+.catalog details{margin:0;padding:6px 0 7px;border-bottom:1px solid var(--line);font-size:.86rem}.catalog details li{border:none;padding:3px 0 3px 15px}
+@media(max-width:720px){.catalog,.result-groups{grid-template-columns:1fr;gap:12px}.lookup{padding:11px}.search-main{padding-top:16px}}

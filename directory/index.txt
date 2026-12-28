@@ -1,0 +1,154 @@
+Arsalan Khan / Portfolio directory
+https://github.com/timedilationv2/technical-writing-portfolio/tree/4a55b226604af922358cd9f4e5c770a4d59081b1
+
+ENGINEERING & INSPECTION
+Electrical System Field Assessment  |  documents/09.pdf
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/documents/09.pdf
+Project details  |  work/electrical-system-field-assessment/index.html
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/work/electrical-system-field-assessment/index.html
+Circulating Water Pipe Inspection Report  |  documents/02.pdf
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/documents/02.pdf
+Project details  |  work/circulating-water-pipe-inspection-report/index.html
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/work/circulating-water-pipe-inspection-report/index.html
+Industrial Equipment Specifications  |  documents/06.pdf
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/documents/06.pdf
+Project details  |  work/industrial-equipment-specifications/index.html
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/work/industrial-equipment-specifications/index.html
+Waste Heat Recovery Questionnaire  |  documents/04.pdf
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/documents/04.pdf
+Project details  |  work/waste-heat-recovery-questionnaire/index.html
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/work/waste-heat-recovery-questionnaire/index.html
+
+POLICIES & PROCEDURES
+HR Policy & Procedure Manual  |  documents/05.pdf
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/documents/05.pdf
+Project details  |  work/hr-and-organizational-management-guidelines/index.html
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/work/hr-and-organizational-management-guidelines/index.html
+Organizational Change Management Framework  |  documents/07.pdf
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/documents/07.pdf
+Project details  |  work/organizational-change-management-framework/index.html
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/work/organizational-change-management-framework/index.html
+
+TECHNICAL EDITING & PROPOSALS
+Battery Pack Assembly — Before & After Editing  |  documents/03.pdf
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/documents/03.pdf
+Project details  |  work/battery-pack-assembly-proposal/index.html
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/work/battery-pack-assembly-proposal/index.html
+Engineering & Construction Capability Statement  |  documents/08.pdf
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/documents/08.pdf
+Project details  |  work/engineering-construction-capability-statement/index.html
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/work/engineering-construction-capability-statement/index.html
+
+ENGINEERING REFERENCES
+Arifwala 150 MW Coal-Fired Power Project  |  work/arifwala-plant-systems/index.html
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/work/arifwala-plant-systems/index.html
+Flight Deck & Avionics Systems  |  work/flight-deck-avionics-systems/index.html
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/work/flight-deck-avionics-systems/index.html
+
+DEVELOPER DOCUMENTATION
+Dispatch API  |  work/dispatch-api/index.html
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/work/dispatch-api/index.html
+Field Notes  |  work/field-notes/index.html
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/work/field-notes/index.html
+VirtualDocs  |  work/virtualdocs/index.html
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/work/virtualdocs/index.html
+DataCleaner  |  work/datacleaner/index.html
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/work/datacleaner/index.html
+NoodleCloud  |  work/noodlecloud/index.html
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/work/noodlecloud/index.html
+
+PUBLISHING TOOLS
+Ember: Writing desk  |  work/ember-writing-desk/index.html
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/work/ember-writing-desk/index.html
+Ember CMS  |  work/ember-cms/index.html
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/work/ember-cms/index.html
+DITADocs  |  work/ditadocs/index.html
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/work/ditadocs/index.html
+TrikiWiki  |  work/trikiwiki/index.html
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/work/trikiwiki/index.html
+Brinker  |  work/brinker/index.html
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/work/brinker/index.html
+
+APPLIED AI & RESEARCH
+Applied AI Lab  |  work/applied-ai-lab/index.html
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/work/applied-ai-lab/index.html
+Ember support assistant  |  work/ember-support-assistant/index.html
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/work/ember-support-assistant/index.html
+TexelCV  |  work/texelcv/index.html
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/work/texelcv/index.html
+Chain-of-Thought Hub  |  work/chain-of-thought-hub/index.html
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/work/chain-of-thought-hub/index.html
+Vision Learning  |  work/vision-learning/index.html
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/work/vision-learning/index.html
+
+SOFTWARE PROTOTYPES
+Workspaces AI  |  work/workspaces-ai/index.html
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/work/workspaces-ai/index.html
+Sophie AI  |  work/sophie-ai/index.html
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/work/sophie-ai/index.html
+FlowAI  |  work/flowai/index.html
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/work/flowai/index.html
+Skittly  |  work/skittly/index.html
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/work/skittly/index.html
+Prompt Sidekick  |  work/prompt-sidekick/index.html
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/work/prompt-sidekick/index.html
+Interactive résumé  |  work/interactive-r-sum/index.html
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/work/interactive-r-sum/index.html
+
+PAGES & SITE SETTINGS
+.nojekyll  |  .nojekyll
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/.nojekyll
+README.md  |  README.md
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/README.md
+index.html  |  index.html
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/index.html
+projects.html  |  projects.html
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/projects.html
+robots.txt  |  robots.txt
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/robots.txt
+sitemap.xml  |  sitemap.xml
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/sitemap.xml
+
+STYLES & SCRIPTS
+assets/pdfjs/pdf.min.mjs  |  assets/pdfjs/pdf.min.mjs
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/assets/pdfjs/pdf.min.mjs
+assets/pdfjs/pdf.worker.min.mjs  |  assets/pdfjs/pdf.worker.min.mjs
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/assets/pdfjs/pdf.worker.min.mjs
+assets/portfolio-pdf-reader.mjs  |  assets/portfolio-pdf-reader.mjs
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/assets/portfolio-pdf-reader.mjs
+theme.css  |  theme.css
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/theme.css
+theme.js  |  theme.js
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/theme.js
+
+FONTS
+assets/fonts/DMMono_400Regular.woff  |  assets/fonts/DMMono_400Regular.woff
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/assets/fonts/DMMono_400Regular.woff
+assets/fonts/IBMPlexSans_400Regular.woff  |  assets/fonts/IBMPlexSans_400Regular.woff
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/assets/fonts/IBMPlexSans_400Regular.woff
+assets/fonts/IBMPlexSans_700Bold.woff  |  assets/fonts/IBMPlexSans_700Bold.woff
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/assets/fonts/IBMPlexSans_700Bold.woff
+assets/pdfjs/standard_fonts/FoxitDingbats.pfb  |  assets/pdfjs/standard_fonts/FoxitDingbats.pfb
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/assets/pdfjs/standard_fonts/FoxitDingbats.pfb
+assets/pdfjs/standard_fonts/FoxitSymbol.pfb  |  assets/pdfjs/standard_fonts/FoxitSymbol.pfb
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/assets/pdfjs/standard_fonts/FoxitSymbol.pfb
+assets/pdfjs/standard_fonts/LiberationSans-Bold.ttf  |  assets/pdfjs/standard_fonts/LiberationSans-Bold.ttf
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/assets/pdfjs/standard_fonts/LiberationSans-Bold.ttf
+assets/pdfjs/standard_fonts/LiberationSans-BoldItalic.ttf  |  assets/pdfjs/standard_fonts/LiberationSans-BoldItalic.ttf
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/assets/pdfjs/standard_fonts/LiberationSans-BoldItalic.ttf
+assets/pdfjs/standard_fonts/LiberationSans-Italic.ttf  |  assets/pdfjs/standard_fonts/LiberationSans-Italic.ttf
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/assets/pdfjs/standard_fonts/LiberationSans-Italic.ttf
+assets/pdfjs/standard_fonts/LiberationSans-Regular.ttf  |  assets/pdfjs/standard_fonts/LiberationSans-Regular.ttf
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/assets/pdfjs/standard_fonts/LiberationSans-Regular.ttf
+
+LICENSES
+assets/fonts/DM-Mono-OFL.txt  |  assets/fonts/DM-Mono-OFL.txt
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/assets/fonts/DM-Mono-OFL.txt
+assets/fonts/IBM-Plex-OFL.txt  |  assets/fonts/IBM-Plex-OFL.txt
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/assets/fonts/IBM-Plex-OFL.txt
+assets/pdfjs/LICENSE  |  assets/pdfjs/LICENSE
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/assets/pdfjs/LICENSE
+assets/pdfjs/standard_fonts/LICENSE_FOXIT  |  assets/pdfjs/standard_fonts/LICENSE_FOXIT
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/assets/pdfjs/standard_fonts/LICENSE_FOXIT
+assets/pdfjs/standard_fonts/LICENSE_LIBERATION  |  assets/pdfjs/standard_fonts/LICENSE_LIBERATION
+https://github.com/timedilationv2/technical-writing-portfolio/blob/4a55b226604af922358cd9f4e5c770a4d59081b1/assets/pdfjs/standard_fonts/LICENSE_LIBERATION
