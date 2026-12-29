@@ -6,3 +6,17 @@
 @media (prefers-reduced-motion:reduce) {
  html,body,* {scroll-behavior:auto!important;transition-duration:0s!important;animation-duration:0s!important}
 }
+
+/* Shared reading surfaces */
+@media screen {
+body:has(>header#top):has(#documents){margin:0 auto;padding:0 5% 65px;background:linear-gradient(#d3ecfa, #f7fbfd 360px);color:#17394d}
+body:has(#documents)>header#top{padding:38px 0 20px}
+header#top h1{font:600 clamp(23px,4vw,34px)/1.2 system-ui;letter-spacing:-.045em;margin-bottom:12px}
+body:has(>header#top):has(#documents) a{color:#15567c}
+body:has(>header#top):has(#documents)>nav{background:#f6fbfdf5;border-color:#a4c6d7;backdrop-filter:blur(12px)}
+body:has(>header#top):has(#documents) h2{color:#164362;border-color:#aec9d6}
+body:has(#pdf)>header:has(.direct),body #portal-header .header-row,body:has(>header a.brand):has(#ai)>header{background:linear-gradient(116deg,#d3ebfa,#f4fbff 65%,#fff3d7);color:#12364e;border-color:#bdd6df}
+body:has(#pdf)>header a,body #portal-header .header-row a.brand,body #portal-header .header-row a.brand :is(span,strong,b),body:has(>header a.brand):has(#ai)>header a{color:#143d58}
+body:has(#pdf)>header .direct{color:#155474}
+body:has(#pdf)>main{background:#edf6fa}
+}
