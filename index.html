@@ -96,7 +96,17 @@ body{overflow-x:clip}
 .landing .choices a:hover,.landing .choices a[aria-selected=true]{background:linear-gradient(110deg,#5550a6aa,#235b80aa);color:white}
 @media(max-width:1020px){.landing header{flex-wrap:wrap}.finder{order:3;width:100%;max-width:560px;margin:auto}}
 @media(max-width:760px){.landing figure text{font-size:17px}.landing header{gap:13px}.landing header nav{display:none}.landing section{padding-top:32px}}
-</style></head><body><main class="wrap" id="top"><div class="landing"><svg class="waves" aria-hidden="true" viewBox="0 0 1440 560" preserveAspectRatio="none"><defs><linearGradient id="mist"><stop stop-color="#64edff"/><stop offset=".32" stop-color="#bb82ff"/><stop offset=".55" stop-color="#9977ff" stop-opacity="0"/><stop offset=".84" stop-color="#68d3ff" stop-opacity=".03"/><stop offset="1" stop-color="#72dfff"/></linearGradient></defs><g fill="none" stroke="url(#mist)" stroke-width=".8"><path d="M0 145 C340 640 450 120 780 350 S1240 530 1440 190"/><path d="M0 151 C340 631 450 124 780 350 S1240 523 1440 196"/><path d="M0 157 C340 622 450 128 780 350 S1240 516 1440 202"/><path d="M0 163 C340 613 450 132 780 350 S1240 509 1440 208"/><path d="M0 169 C340 604 450 136 780 350 S1240 502 1440 214"/><path d="M0 175 C340 595 450 140 780 350 S1240 495 1440 220"/><path d="M0 181 C340 586 450 144 780 350 S1240 488 1440 226"/><path d="M0 187 C340 577 450 148 780 350 S1240 481 1440 232"/><path d="M0 193 C340 568 450 152 780 350 S1240 474 1440 238"/><path d="M0 199 C340 559 450 156 780 350 S1240 467 1440 244"/><path d="M0 205 C340 550 450 160 780 350 S1240 460 1440 250"/><path d="M0 211 C340 541 450 164 780 350 S1240 453 1440 256"/><path d="M0 217 C340 532 450 168 780 350 S1240 446 1440 262"/><path d="M0 223 C340 523 450 172 780 350 S1240 439 1440 268"/><path d="M0 229 C340 514 450 176 780 350 S1240 432 1440 274"/><path d="M0 235 C340 505 450 180 780 350 S1240 425 1440 280"/><path d="M0 241 C340 496 450 184 780 350 S1240 418 1440 286"/><path d="M0 247 C340 487 450 188 780 350 S1240 411 1440 292"/><path d="M0 253 C340 478 450 192 780 350 S1240 404 1440 298"/><path d="M0 259 C340 469 450 196 780 350 S1240 397 1440 304"/><path d="M0 265 C340 460 450 200 780 350 S1240 390 1440 310"/><path d="M0 271 C340 451 450 204 780 350 S1240 383 1440 316"/><path d="M0 277 C340 442 450 208 780 350 S1240 376 1440 322"/><path d="M0 283 C340 433 450 212 780 350 S1240 369 1440 328"/><path d="M0 289 C340 424 450 216 780 350 S1240 362 1440 334"/><path d="M0 295 C340 415 450 220 780 350 S1240 355 1440 340"/><path d="M0 301 C340 406 450 224 780 350 S1240 348 1440 346"/><path d="M0 307 C340 397 450 228 780 350 S1240 341 1440 352"/><path d="M0 313 C340 388 450 232 780 350 S1240 334 1440 358"/><path d="M0 319 C340 379 450 236 780 350 S1240 327 1440 364"/><path d="M0 325 C340 370 450 240 780 350 S1240 320 1440 370"/><path d="M0 331 C340 361 450 244 780 350 S1240 313 1440 376"/><path d="M0 337 C340 352 450 248 780 350 S1240 306 1440 382"/><path d="M0 343 C340 343 450 252 780 350 S1240 299 1440 388"/></g></svg><header><strong>Arsalan Khan</strong><div class="finder" role="search"><div class="findbar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="m16 16 6 6"/></svg><label><input id="lookup" type="text" role="combobox" aria-label="Search portfolio" aria-expanded="false" aria-controls="matches" aria-autocomplete="list" autocomplete="off" placeholder="Search portfolio"><em></em></label><button type="button" aria-label="Browse portfolio options" aria-controls="matches" aria-expanded="false">•••</button></div><div class="choices" id="matches" role="listbox" aria-label="Portfolio results" hidden></div></div><nav><a href="#samples">Portfolio gallery</a><a href="directory/index.html">Directory</a><a href="#about">About</a><a href="#contact">Contact</a></nav></header>
+</style><style>
+.finder .findbar,.choices button{width:100%;border:0;color:#eef1ff;font:inherit;cursor:pointer;text-align:left}
+.finder .findbar{min-height:48px;padding:0 20px}
+.finder .findbar span{margin-left:auto;font-size:22px;line-height:1;transform:translateY(-3px)}
+.findbar[aria-expanded=true] span{transform:rotate(180deg)}
+.choices button{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px;border-radius:14px;font-size:15px;background:none}
+.choices button span{color:#a5deff;font-size:13px;white-space:nowrap}
+.choices button:hover,.choices button:focus-visible,.choices a:focus-visible{background:linear-gradient(110deg,#5550a6aa,#235b80aa)}
+.choices button:active{transform:scale(.98)}
+.finder button:focus-visible{outline:2px solid #91edff;outline-offset:-2px}
+</style></head><body><main class="wrap" id="top"><div class="landing"><svg class="waves" aria-hidden="true" viewBox="0 0 1440 560" preserveAspectRatio="none"><defs><linearGradient id="mist"><stop stop-color="#64edff"/><stop offset=".32" stop-color="#bb82ff"/><stop offset=".55" stop-color="#9977ff" stop-opacity="0"/><stop offset=".84" stop-color="#68d3ff" stop-opacity=".03"/><stop offset="1" stop-color="#72dfff"/></linearGradient></defs><g fill="none" stroke="url(#mist)" stroke-width=".8"><path d="M0 145 C340 640 450 120 780 350 S1240 530 1440 190"/><path d="M0 151 C340 631 450 124 780 350 S1240 523 1440 196"/><path d="M0 157 C340 622 450 128 780 350 S1240 516 1440 202"/><path d="M0 163 C340 613 450 132 780 350 S1240 509 1440 208"/><path d="M0 169 C340 604 450 136 780 350 S1240 502 1440 214"/><path d="M0 175 C340 595 450 140 780 350 S1240 495 1440 220"/><path d="M0 181 C340 586 450 144 780 350 S1240 488 1440 226"/><path d="M0 187 C340 577 450 148 780 350 S1240 481 1440 232"/><path d="M0 193 C340 568 450 152 780 350 S1240 474 1440 238"/><path d="M0 199 C340 559 450 156 780 350 S1240 467 1440 244"/><path d="M0 205 C340 550 450 160 780 350 S1240 460 1440 250"/><path d="M0 211 C340 541 450 164 780 350 S1240 453 1440 256"/><path d="M0 217 C340 532 450 168 780 350 S1240 446 1440 262"/><path d="M0 223 C340 523 450 172 780 350 S1240 439 1440 268"/><path d="M0 229 C340 514 450 176 780 350 S1240 432 1440 274"/><path d="M0 235 C340 505 450 180 780 350 S1240 425 1440 280"/><path d="M0 241 C340 496 450 184 780 350 S1240 418 1440 286"/><path d="M0 247 C340 487 450 188 780 350 S1240 411 1440 292"/><path d="M0 253 C340 478 450 192 780 350 S1240 404 1440 298"/><path d="M0 259 C340 469 450 196 780 350 S1240 397 1440 304"/><path d="M0 265 C340 460 450 200 780 350 S1240 390 1440 310"/><path d="M0 271 C340 451 450 204 780 350 S1240 383 1440 316"/><path d="M0 277 C340 442 450 208 780 350 S1240 376 1440 322"/><path d="M0 283 C340 433 450 212 780 350 S1240 369 1440 328"/><path d="M0 289 C340 424 450 216 780 350 S1240 362 1440 334"/><path d="M0 295 C340 415 450 220 780 350 S1240 355 1440 340"/><path d="M0 301 C340 406 450 224 780 350 S1240 348 1440 346"/><path d="M0 307 C340 397 450 228 780 350 S1240 341 1440 352"/><path d="M0 313 C340 388 450 232 780 350 S1240 334 1440 358"/><path d="M0 319 C340 379 450 236 780 350 S1240 327 1440 364"/><path d="M0 325 C340 370 450 240 780 350 S1240 320 1440 370"/><path d="M0 331 C340 361 450 244 780 350 S1240 313 1440 376"/><path d="M0 337 C340 352 450 248 780 350 S1240 306 1440 382"/><path d="M0 343 C340 343 450 252 780 350 S1240 299 1440 388"/></g></svg><header><strong>Arsalan Khan</strong><div class="finder"><button class="findbar" type="button" aria-controls="matches" aria-expanded="false" data-help="Choose a subject, then open a sample or project. No typing needed."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>Browse by category<span aria-hidden="true">⌄</span></button><div class="choices" id="matches" hidden></div></div><nav><a href="#samples">Portfolio gallery</a><a href="directory/index.html">Directory</a><a href="#about">About</a><a href="#contact">Contact</a></nav></header>
 <section><figure><svg viewBox="0 0 360 340" role="img" aria-label="Hello, I’m Arsalan Khan"><defs><path id="arc" d="M 11 185 A169 169 0 0 1 349 185"/><clipPath id="circle"><circle cx="180" cy="185" r="151"/></clipPath></defs><defs><linearGradient id="rim" x2="1" y2="1"><stop stop-color="#84fffe"/><stop offset=".5" stop-color="#9887ff"/><stop offset="1" stop-color="#eba6ff"/></linearGradient></defs><circle cx="180" cy="185" r="153" fill="url(#rim)" style="filter:drop-shadow(0 0 14px #9573ff99)"/><image href="1793694317694.png" x="29" y="34" width="302" height="302" clip-path="url(#circle)"/><text fill="#194cd2" font-family="Georgia" font-size="26" letter-spacing="2"><textPath href="#arc" startOffset="50%" text-anchor="middle">HELLO, I’M ARSALAN</textPath></text></svg><aside><a href="https://github.com/timedilationv2">GitHub ↗</a><a href="https://www.linkedin.com/in/timedilation/">LinkedIn ↗</a><a href="mailto:timedilationv2@gmail.com">Gmail ↗</a></aside></figure>
 <div class="introcopy"><small>Portfolio <span>Seattle area</span></small><h1>Technical writer</h1><p>I write procedures, engineering reports, and API guides. Explore a 178-page power plant proposal I made searchable, or see how I help developers recover from failed shipping requests.</p><a href="mailto:timedilationv2@gmail.com">Contact me <span>↗</span></a></div></section>
 <article><a href="#samples">View samples <span>↙</span></a><a href="directory/index.html">File directory <span>↘</span></a></article>
@@ -112,37 +122,45 @@ body{overflow-x:clip}
         function makeCard(i,href,label,marker){const card=document.createElement('article');card.className='card';if(marker==='PDF sample')card.id='sample-'+new URL(href,location.href).searchParams.get('file');const cover=document.createElement('div');cover.className='cover';const tag=document.createElement('span');tag.textContent=marker;const number=document.createElement('b');number.textContent=i.pageCount?i.pageCount+(Number(i.pageCount)===1?' page':' pages'):'↗';cover.append(tag,number);const body=document.createElement('div');body.className='card-body';const h=document.createElement('h3');h.textContent=i.title;const p=document.createElement('p');p.textContent=i.type||i.desc||'';const a=document.createElement('a');a.href=href;a.setAttribute('aria-label',label+' — '+i.title);a.target=marker==='PDF sample'?'_self':'_blank';a.rel='noopener noreferrer';a.textContent=label+(marker==='PDF sample'?' →':' ↗');body.append(h,p,a);card.append(cover,body);return card}
         const pdfs=catalog.filter(i=>pdfPath(i)).sort((a,b)=>(a.featured??999)-(b.featured??999));pdfs.forEach(i=>document.getElementById('pdfs').append(makeCard(i,'viewer.html?from=samples&file='+pdfPath(i).split('/').pop().slice(0,2),'Open PDF','PDF sample')));
         catalog.filter(i=>!pdfPath(i)&&i.id!=='arifwala-plant-systems'&&i.featured!=null&&(i.links||[]).length).sort((a,b)=>a.featured-b.featured).forEach(i=>document.getElementById('projects-grid').append(makeCard(i,new URL(i.links[0].url,base).href,i.links[0].label||'Open project','Project')));
-        </script><script>
-(()=>{
-const root=document.querySelector('.finder'),input=root.querySelector('input'),menu=root.querySelector('button'),list=root.querySelector('.choices')
-const items=Array.from(document.querySelectorAll('.shortcuts a'),(a,i)=>[["Portfolio gallery","File directory","Portfolio MCP","About Arsalan","Contact"][i],a.href,a.textContent])
-items.push(['Arifwala project portal','reader/index.html#home','power plant engineering reference drawings'])
-for(const card of document.querySelectorAll('.card-body'))items.push([card.querySelector('h3').textContent,card.querySelector('a').href,card.parentElement.textContent])
-let active=-1
-function close(){list.hidden=true;input.removeAttribute('aria-activedescendant');for(const el of [input,menu])el.setAttribute('aria-expanded','false')}
-function show(){
-const q=input.value.trim().toLowerCase()
-list.replaceChildren();active=-1;input.removeAttribute('aria-activedescendant')
-for(const [title,url,desc] of (q?items.filter(row=>q.split(/\s+/).every(w=>(row[0]+' '+row[2]).toLowerCase().includes(w))):items.slice(0,5))){
-const a=document.createElement('a');a.href=url;a.textContent=title;a.id='result-'+list.childElementCount;a.setAttribute('role','option');a.tabIndex=-1;a.onclick=()=>{close();input.value='';input.blur()};list.append(a)}
-if(!list.children.length){let msg=document.createElement('output');msg.textContent='No matches. Try “API” or “plant”.';list.append(msg)}
-list.hidden=false;list.scrollTop=0;for(const el of [input,menu])el.setAttribute('aria-expanded','true')}
-input.onclick=show;input.oninput=show;input.onfocus=show
-menu.onmousedown=e=>e.preventDefault()
-menu.onclick=()=>{if(!list.hidden&&!input.value){close();return}input.value='';input.focus();show()}
+        </script><script>(()=>{
+const root=document.querySelector('.finder'),trigger=root.querySelector('button'),panel=root.querySelector('.choices')
+const docs=Array.from(document.querySelectorAll('#pdfs .card,#projects-grid .card'),card=>[card.querySelector('h3').textContent,card.querySelector('a').href,card.querySelector('a').target])
+docs.push(['Arifwala power plant reference','reader/index.html#home',''])
+const groups=[
+['Engineering & specifications',/Requirements|Industrial Equipment|Engineering Services|Arifwala/,'Explore equipment specifications, project requirements and the power plant reference.'],
+['Inspection reports',/Inspection/,'Compare electrical assessments, site observations and corrective actions.'],
+['Policies & procedures',/HR Policy|Organizational Change/,'Browse HR policies and guidance for teams managing organizational change.'],
+['API documentation',/API Troubleshooting/,'Explore a developer guide to recovering from failed shipping requests.'],
+['Technical editing',/Before-and-After/,'Compare original engineering prose with a plain-language revision.'],
+['All work',/./,'Browse all eight PDFs and both featured projects in one list.']]
+const controls=()=>Array.from(panel.querySelectorAll('button,a'))
+function row(title,help,action,count){
+const b=document.createElement('button');b.type='button';b.textContent=title;b.dataset.help=help
+if(count){const n=document.createElement('span');n.textContent=count+'  ›';b.append(n)}
+b.onclick=action;panel.append(b)}
+function categories(){
+panel.replaceChildren()
+for(const [title,pattern,help] of groups){
+const matches=docs.filter(([name])=>pattern.test(name))
+if(matches.length)row(title,help,()=>{
+panel.replaceChildren()
+row('‹  All categories','Go back to the list of subjects.',()=>{categories();controls()[0].focus()})
+for(const [label,url,target] of matches){const a=document.createElement('a');a.textContent=label;a.href=url;a.target=target||'_self';a.rel='noopener';a.onclick=()=>close();panel.append(a)}
+panel.scrollTop=0;controls()[1].focus({preventScroll:true})
+},matches.length)}
+panel.scrollTop=0}
+function close(){panel.hidden=true;trigger.setAttribute('aria-expanded','false')}
+function open(){categories();panel.hidden=false;trigger.setAttribute('aria-expanded','true')}
+trigger.onclick=()=>panel.hidden?open():close()
 root.onkeydown=e=>{
-if(e.key==='Escape'){input.value='';close();input.blur();return}
-if(e.target!==input)return
-if(e.key==='Enter'&&!list.hidden){list.querySelectorAll('a')[Math.max(0,active)]?.click();return}
-if(!['ArrowUp','ArrowDown'].includes(e.key))return
-e.preventDefault();if(list.hidden)show();const nodes=list.querySelectorAll('a');if(!nodes.length)return
-active=e.key==='ArrowDown'?(active+1)%nodes.length:(active<=0?nodes.length:active)-1
-nodes.forEach((a,i)=>a.setAttribute('aria-selected',String(i===active)));input.setAttribute('aria-activedescendant',nodes[active].id);nodes[active].scrollIntoView({block:'nearest'})}
-document.addEventListener('pointerdown',e=>{if(!root.contains(e.target))close()})
-document.addEventListener('focusin',e=>{if(!root.contains(e.target))close()})
-document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();input.focus();show()}})
-})()
-</script><style>
+if(e.key==='Escape'){close();trigger.focus();return}
+if(!['ArrowDown','ArrowUp'].includes(e.key))return
+e.preventDefault();if(panel.hidden)open()
+const options=controls(),i=options.indexOf(document.activeElement)
+options[e.key==='ArrowDown'?(i+1)%options.length:(i<=0?options.length:i)-1].focus()}
+for(const event of ['pointerdown','focusin'])document.addEventListener(event,e=>{if(!root.contains(e.target))close()})
+document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();open();controls()[0].focus()}})
+})()</script><style>
 #clickHint{position:fixed;z-index:9999;pointer-events:none;max-width:min(315px,calc(100vw - 24px));padding:13px 16px;border:1px solid #b0caff45;border-radius:15px;background:linear-gradient(135deg,#161a30fa,#090b15fa);box-shadow:0 10px 32px #0007,inset 0 1px #ffffff12;color:#edf2ff;font:400 14px/1.5 -apple-system,BlinkMacSystemFont,Arial,sans-serif;text-align:left}
 #clickHint::before{content:"";display:inline-block;width:6px;height:6px;margin:0 9px 2px 0;background:#93ebff;border-radius:50%;box-shadow:0 0 10px #6beeffaa}
 </style><div id="clickHint" role="tooltip" hidden></div>
@@ -172,8 +190,7 @@ const docs=new Map()
 document.querySelectorAll('#pdfs a').forEach((a,i)=>docs.set(a.href,(pdf[catalog.findIndex(c=>c.title===a.closest('.card').querySelector('h3').textContent)-1]||'Read this writing sample.')+' Opens in the PDF viewer.'))
 document.querySelectorAll('#projects-grid a').forEach(a=>{const c=catalog.find(x=>x.title===a.closest('.card').querySelector('h3').textContent);docs.set(a.href,c?.desc||'Explore this project and its documentation.')})
 function explain(el){
-if(el.matches('input'))return 'Type a topic like “inspection” or “API”. Use the arrow keys to choose a result and Enter to open it.'
-if(el.matches('button'))return 'Browse five shortcuts without typing. If you’ve entered a search, this clears it.'
+if(el.dataset.help)return el.dataset.help
 const url=el.href
 let msg=docs.get(url)||Object.entries(tips).find(([key])=>new URL(key,location.href).href===url)?.[1]
 if(url.startsWith('mailto:'))return 'Start an email to timedilationv2@gmail.com in your email app. You can edit it before sending.'
