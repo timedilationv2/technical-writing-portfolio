@@ -142,4 +142,64 @@ document.addEventListener('pointerdown',e=>{if(!root.contains(e.target))close()}
 document.addEventListener('focusin',e=>{if(!root.contains(e.target))close()})
 document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();input.focus();show()}})
 })()
+</script><style>
+#clickHint{position:fixed;z-index:9999;pointer-events:none;max-width:min(315px,calc(100vw - 24px));padding:13px 16px;border:1px solid #b0caff45;border-radius:15px;background:linear-gradient(135deg,#161a30fa,#090b15fa);box-shadow:0 10px 32px #0007,inset 0 1px #ffffff12;color:#edf2ff;font:400 14px/1.5 -apple-system,BlinkMacSystemFont,Arial,sans-serif;text-align:left}
+#clickHint::before{content:"";display:inline-block;width:6px;height:6px;margin:0 9px 2px 0;background:#93ebff;border-radius:50%;box-shadow:0 0 10px #6beeffaa}
+</style><div id="clickHint" role="tooltip" hidden></div>
+<script>
+(()=>{
+const hint=document.querySelector('#clickHint'),tips={
+'#samples':'Jump to the eight PDF samples below. Pick a report or manual to read it in your browser.',
+'directory/index.html':'Browse the full collection by file and project, including work outside the featured gallery.',
+'directory/index.html#work':'Jump to the project list in the directory to explore documentation sites and interactive demos.',
+'#about':'Read what Arsalan contributed to a team inspection report and an independent API guide.',
+'#contact':'Jump to the contact section for Arsalan’s email link.',
+'reader/index.html#home':'Explore the Arifwala power plant proposal by system, drawing or original page.',
+'reader/index.html#summary/page-1':'Start with a shorter explanation of the plant design before diving into the full proposal.',
+'reader/index.html#drawings/register':'Browse the drawing register to find diagrams for individual plant systems.',
+'reader/index.html#report/full/page-1':'Open the 178-page proposal at page one in the online reader.',
+'archive.html#ai':'Explore the portfolio’s AI search options and ways to ask questions about the work.'}
+const pdf=[
+'See how personnel policies, procedures and forms fit together in one HR manual.',
+'Read a co-authored electrical assessment and see how Arsalan revised the technical findings.',
+'Follow the steps for planning a change, communicating it and checking whether teams adopted it.',
+'See the questionnaire engineers use to capture operating conditions and project requirements.',
+'Check how the specification separates equipment details from what the supplier provides.',
+'See how engineering services and project disciplines are presented to a prospective client.',
+'Compare site photos with drawings and follow the findings through to corrective actions.',
+'Compare the original engineering text with a plain-language edit and see which questions still need an engineer.']
+const docs=new Map()
+document.querySelectorAll('#pdfs a').forEach((a,i)=>docs.set(a.href,(pdf[catalog.findIndex(c=>c.title===a.closest('.card').querySelector('h3').textContent)-1]||'Read this writing sample.')+' Opens in the PDF viewer.'))
+document.querySelectorAll('#projects-grid a').forEach(a=>{const c=catalog.find(x=>x.title===a.closest('.card').querySelector('h3').textContent);docs.set(a.href,c?.desc||'Explore this project and its documentation.')})
+function explain(el){
+if(el.matches('input'))return 'Type a topic like “inspection” or “API”. Use the arrow keys to choose a result and Enter to open it.'
+if(el.matches('button'))return 'Browse five shortcuts without typing. If you’ve entered a search, this clears it.'
+const url=el.href
+let msg=docs.get(url)||Object.entries(tips).find(([key])=>new URL(key,location.href).href===url)?.[1]
+if(url.startsWith('mailto:'))return 'Start an email to timedilationv2@gmail.com in your email app. You can edit it before sending.'
+if(url.includes('linkedin.com'))msg='Visit Arsalan’s LinkedIn profile to review his experience or send a connection request.'
+if(url.includes('github.com/'))msg='Browse Arsalan’s GitHub repositories to see the source files behind his projects.'
+if(url.includes('arsalan-portfolio-mcp'))msg='See how to connect your AI assistant to the portfolio so it can find examples and cite the source documents.'
+return (msg||'Open this project to explore the documentation.')+(el.target==='_blank'?' Opens in a new tab.':'')}
+let current,timer
+function hide(){clearTimeout(timer);hint.hidden=true;current?.removeAttribute('aria-describedby');current=null}
+function start(el,x,y){
+if(!el||current===el)return
+hide();current=el
+timer=setTimeout(()=>{
+if(!el.getClientRects().length)return hide()
+hint.textContent=explain(el);hint.hidden=false;el.setAttribute('aria-describedby',hint.id)
+const r=el.getBoundingClientRect(),w=hint.offsetWidth,h=hint.offsetHeight
+let left=x??r.left,top=(y??r.bottom)+16
+if(top+h>innerHeight-12)top=(y??r.top)-h-16
+hint.style.left=Math.max(12,Math.min(left,innerWidth-w-12))+'px'
+hint.style.top=Math.max(12,top)+'px'
+},320)}
+const selector='a[href],.finder button,.finder input'
+document.addEventListener('pointerover',e=>{if(e.pointerType==='mouse')start(e.target.closest(selector),e.clientX,e.clientY)})
+document.addEventListener('pointerout',e=>{if(current?.contains(e.target)&&!current.contains(e.relatedTarget))hide()})
+document.addEventListener('focusin',e=>{if(e.target.matches(selector)&&e.target.matches(':focus-visible')&&!e.target.matches('input'))start(e.target)})
+document.addEventListener('focusout',hide)
+for(const event of ['pointerdown','scroll','resize','keydown','blur'])window.addEventListener(event,hide,true)
+})()
 </script></body></html>
